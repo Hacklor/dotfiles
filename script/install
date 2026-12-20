@@ -12,7 +12,7 @@ for f in $mydir/rc/*; do
   dest="$HOME/.$file"
   source="$mydir/rc/$file"
 
-  if [[ -f $dest || -d $dest ]]; then
+  if [ -f $dest || -d $dest ]; then
     mkdir -p $backup
     echo "Making backup of $dest in $backup"
     cp -R $dest $backup/$file
@@ -21,9 +21,5 @@ for f in $mydir/rc/*; do
   ln -fs $source $dest
 
 done
-
-# Symlink NeoVim init
-echo "Symlink NeoVim ~/.config/nvim/init.vim to ~/.dotfiles/rc/init.vim"
-ln -fs $mydir/rc/init.vim ~/.config/nvim/init.vim
 
 echo "Done."

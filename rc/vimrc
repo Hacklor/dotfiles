@@ -24,7 +24,7 @@ Bundle 'gmarik/vundle'
 Bundle 'Syntastic'
 Bundle 'tpope/vim-fugitive'
 Bundle 'kien/ctrlp.vim'
-Bundle 'neoclide/coc.nvim', { 'branch': 'release' }
+" Bundle 'neoclide/coc.nvim', { 'branch': 'release' }
 " Bundle 'mileszs/ack.vim'
 
 " Colorschemes
@@ -37,12 +37,12 @@ Bundle 'hail2u/vim-css3-syntax'
 " Bundle 'kchmck/vim-coffee-script'
 
 " Ruby / Rails
-Bundle 'vim-ruby/vim-ruby'
-Bundle 'tpope/vim-rails'
+" Bundle 'vim-ruby/vim-ruby'
+" Bundle 'tpope/vim-rails'
 " Bundle 'tpope/vim-cucumber'
 " Bundle 'tpope/vim-haml'
 " Bundle 'slim-template/vim-slim'
-Bundle 'thoughtbot/vim-rspec'
+" Bundle 'thoughtbot/vim-rspec'
 
 " Elixir
 " Bundle 'elixir-lang/vim-elixir'
@@ -51,18 +51,18 @@ Bundle 'thoughtbot/vim-rspec'
 " Bundle 'neovimhaskell/haskell-vim'
 
 " Javascript
-Bundle 'isRuslan/vim-es6'
-Bundle 'pangloss/vim-javascript'
-Bundle 'mxw/vim-jsx'
-Bundle 'maxmellon/vim-jsx-pretty'
-Bundle 'curist/vim-angular-template'
+" Bundle 'isRuslan/vim-es6'
+" Bundle 'pangloss/vim-javascript'
+" Bundle 'mxw/vim-jsx'
+" Bundle 'maxmellon/vim-jsx-pretty'
+" Bundle 'curist/vim-angular-template'
 " Bundle 'othree/yajs.vim'
 " Bundle 'othree/javascript-libraries-syntax.vim'
 " Bundle 'othree/es.next.syntax.vim'
 
 " Pug Templating Enging
-Bundle 'digitaltoad/vim-pug'
-Bundle 'iloginow/vim-stylus'
+" Bundle 'digitaltoad/vim-pug'
+" Bundle 'iloginow/vim-stylus'
 
 " Other syntax
 Bundle 'tpope/vim-markdown'
@@ -86,11 +86,6 @@ if needsToInstallBundles == 1
 endif
 
 filetype plugin indent on
-
-" =========================
-" NEOVIM
-" =========================
-let g:python3_host_prog = '/usr/local/bin/python3' " Let NeoVim make use of Python 3 (instead of Python 2)
 
 " ==========================
 " SETTINGS
@@ -139,6 +134,7 @@ endif
 
 " NeoVim only settings
 if has('nvim')
+  " let g:python3_host_prog = '/usr/local/bin/python3' " Let NeoVim make use of Python 3 (instead of Python 2)
 endif
 
 " Indenting always 2 spaces, sorry Python

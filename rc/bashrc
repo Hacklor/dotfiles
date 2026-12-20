@@ -28,4 +28,4 @@ for PARENT_DIR in ${PROJECT_PARENT_DIRS[@]} ; do
   fi
 done
 
-export PATH="$PATH:$HOME/.rvm/bin" # Add RVM to PATH for scripting
+# export PATH="$PATH:$HOME/.rvm/bin" # Add RVM to PATH for scripting
